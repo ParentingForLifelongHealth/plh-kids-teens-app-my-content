@@ -9,17 +9,17 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 3 |
-| button | 116 |
+| button | 117 |
 | combo_box | 25 |
 | data_items | 183 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 116 |
+| display_group | 118 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
-| image | 26 |
+| image | 27 |
 | items | 16 |
-| lottie_animation | 5 |
+| lottie_animation | 6 |
 | nested_properties | 251 |
 | number_selector | 1 |
 | plh_bottom_nav | 1 |
@@ -37,11 +37,11 @@
 | select_text | 1 |
 | set_field | 4 |
 | set_variable | 3106 |
-| simple_checkbox | 1 |
+| simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 4 |
 | template | 909 |
-| text | 291 |
+| text | 295 |
 | text_area | 3 |
 | text_box | 24 |
 | text_bubble | 13 |
@@ -61,11 +61,11 @@
 | app_update | 1 |
 | asset_pack | 4 |
 | auth | 3 |
-| emit: completed | 635 |
+| emit: completed | 636 |
 | emit: force_reload | 3 |
 | emit: force_reprocess | 17 |
 | emit: force_restart | 3 |
-| emit: server_sync | 6 |
+| emit: server_sync | 8 |
 | emit: set_language | 2 |
 | emit: uncompleted | 638 |
 | feedback | 13 |
@@ -79,7 +79,7 @@
 | reset_data | 3 |
 | save_to_device | 1 |
 | set_data | 94 |
-| set_field | 125 |
+| set_field | 129 |
 | set_item | 30 |
 | set_local | 125 |
 | share | 3 |
@@ -659,7 +659,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | global |  | 11 |
 | global | legal_terms | 1 |
 | global | onboarding | 10 |
-| template |  | 151 |
+| template |  | 152 |
 | template | generated | 694 |
 | template | legal_terms | 4 |
 </details>
