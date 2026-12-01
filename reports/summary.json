@@ -27,7 +27,7 @@
       },
       {
         "type": "button",
-        "count": 116
+        "count": 117
       },
       {
         "type": "combo_box",
@@ -47,7 +47,7 @@
       },
       {
         "type": "display_group",
-        "count": 116
+        "count": 118
       },
       {
         "type": "drawer",
@@ -59,7 +59,7 @@
       },
       {
         "type": "image",
-        "count": 26
+        "count": 27
       },
       {
         "type": "items",
@@ -67,7 +67,7 @@
       },
       {
         "type": "lottie_animation",
-        "count": 5
+        "count": 6
       },
       {
         "type": "nested_properties",
@@ -139,7 +139,7 @@
       },
       {
         "type": "simple_checkbox",
-        "count": 1
+        "count": 3
       },
       {
         "type": "task_card",
@@ -155,7 +155,7 @@
       },
       {
         "type": "text",
-        "count": 291
+        "count": 295
       },
       {
         "type": "text_area",
@@ -211,7 +211,7 @@
       },
       {
         "type": "emit: completed",
-        "count": 635
+        "count": 636
       },
       {
         "type": "emit: force_reload",
@@ -227,7 +227,7 @@
       },
       {
         "type": "emit: server_sync",
-        "count": 6
+        "count": 8
       },
       {
         "type": "emit: set_language",
@@ -283,7 +283,7 @@
       },
       {
         "type": "set_field",
-        "count": 125
+        "count": 129
       },
       {
         "type": "set_item",
@@ -2938,7 +2938,7 @@
       {
         "type": "template",
         "subtype": null,
-        "total": 151
+        "total": 152
       },
       {
         "type": "template",
