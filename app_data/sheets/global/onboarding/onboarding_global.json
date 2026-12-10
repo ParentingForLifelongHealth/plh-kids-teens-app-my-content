@@ -7,12 +7,20 @@
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_language_select",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_remote_assets",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "has_proximal_outcomes",
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -20,7 +28,8 @@
       "value": "assets_",
       "_translations": {
         "value": {}
-      }
+      },
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -44,27 +53,38 @@
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_splash",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "onboarding_splash_manual_advance",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_terms_login",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "login_is_mandatory",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "has_onboarding_data_consent",
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
       "name": "has_onboarding_settings",
-      "value": false
+      "value": false,
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -90,11 +110,13 @@
       "value": "200px",
       "_translations": {
         "value": {}
-      }
+      },
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
-      "name": "onboarding_footer_image_asset"
+      "name": "onboarding_footer_image_asset",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -246,7 +268,8 @@
     },
     {
       "type": "declare_global_constant",
-      "name": "onboarding_completed_lottie_asset"
+      "name": "onboarding_completed_lottie_asset",
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -267,6 +290,25 @@
           "my_ms": true
         }
       }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_completed_button",
+      "value": "Continue",
+      "_translations": {
+        "value": {
+          "my_ms": true
+        }
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_completed_background_colour",
+      "value": "var(--ion-background-color)",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true
     },
     {
       "type": "declare_global_constant",
@@ -374,6 +416,99 @@
       "type": "declare_global_constant",
       "name": "onboarding_no_connection_troubleshoot",
       "value": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_no_space_image",
+      "value": "images/icons/bug.svg",
+      "_translations": {
+        "value": {}
+      },
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_no_space_title",
+      "value": "Your phone is full",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_no_space_text",
+      "value": "Your phone has no space left to load your plan.\n\nLet's make some room together.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_no_space_button_text",
+      "value": "Try again",
+      "_translations": {
+        "value": {
+          "my_ms": true
+        }
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_no_space_troubleshoot_title",
+      "value": "WHAT TO DO FIRST",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_no_space_troubleshoot",
+      "value": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_data_consent_lottie_asset",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_data_consent_image_asset",
+      "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_data_consent_intro_text",
+      "value": "Making the app work for you",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_data_consent_impact_text",
+      "value": "I agree that Parenting for Lifelong Health can use what I choose to share about my wellbeing, my child’s health and development, and any difficult or unsafe experiences my child has had, to see if the programme helps families.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_data_consent_personalisation_text",
+      "value": "I agree that Parenting for Lifelong Health can use my details (like my name, location and family information) to personalise the app. I need this to use the app.",
+      "_translations": {
+        "value": {}
+      }
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "onboarding_data_consent_required_text",
+      "value": "Please tick the second box to continue.",
       "_translations": {
         "value": {}
       }

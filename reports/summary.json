@@ -27,7 +27,7 @@
       },
       {
         "type": "button",
-        "count": 116
+        "count": 119
       },
       {
         "type": "combo_box",
@@ -35,7 +35,7 @@
       },
       {
         "type": "data_items",
-        "count": 183
+        "count": 184
       },
       {
         "type": "debug_toggle",
@@ -47,7 +47,7 @@
       },
       {
         "type": "display_group",
-        "count": 116
+        "count": 126
       },
       {
         "type": "drawer",
@@ -59,7 +59,7 @@
       },
       {
         "type": "image",
-        "count": 26
+        "count": 29
       },
       {
         "type": "items",
@@ -67,7 +67,7 @@
       },
       {
         "type": "lottie_animation",
-        "count": 5
+        "count": 6
       },
       {
         "type": "nested_properties",
@@ -111,7 +111,7 @@
       },
       {
         "type": "plh_progress_bar",
-        "count": 4
+        "count": 8
       },
       {
         "type": "qr_code",
@@ -135,11 +135,11 @@
       },
       {
         "type": "set_variable",
-        "count": 3106
+        "count": 3125
       },
       {
         "type": "simple_checkbox",
-        "count": 1
+        "count": 3
       },
       {
         "type": "task_card",
@@ -151,11 +151,11 @@
       },
       {
         "type": "template",
-        "count": 909
+        "count": 914
       },
       {
         "type": "text",
-        "count": 291
+        "count": 302
       },
       {
         "type": "text_area",
@@ -171,7 +171,7 @@
       },
       {
         "type": "title",
-        "count": 66
+        "count": 68
       },
       {
         "type": "toggle_bar",
@@ -203,7 +203,7 @@
       },
       {
         "type": "asset_pack",
-        "count": 4
+        "count": 6
       },
       {
         "type": "auth",
@@ -211,7 +211,7 @@
       },
       {
         "type": "emit: completed",
-        "count": 635
+        "count": 639
       },
       {
         "type": "emit: force_reload",
@@ -227,7 +227,7 @@
       },
       {
         "type": "emit: server_sync",
-        "count": 6
+        "count": 8
       },
       {
         "type": "emit: set_language",
@@ -283,7 +283,7 @@
       },
       {
         "type": "set_field",
-        "count": 125
+        "count": 131
       },
       {
         "type": "set_item",
@@ -291,7 +291,7 @@
       },
       {
         "type": "set_local",
-        "count": 125
+        "count": 135
       },
       {
         "type": "share",
@@ -308,6 +308,30 @@
       {
         "type": "user",
         "count": 3
+      }
+    ]
+  },
+  "app_size_on_device": {
+    "data": [
+      {
+        "item": "App code (estimate)",
+        "download": "-",
+        "on_device": "16.2 MB"
+      },
+      {
+        "item": "App content (sheets and translations)",
+        "download": "-",
+        "on_device": "8.2 MB"
+      },
+      {
+        "item": "Bundled assets",
+        "download": "-",
+        "on_device": "93.5 MB"
+      },
+      {
+        "item": "Total",
+        "download": "-",
+        "on_device": "117.9 MB"
       }
     ]
   },
@@ -1388,7 +1412,7 @@
       },
       {
         "path": "images/icons/bug.svg",
-        "count": 2,
+        "count": 7,
         "size_kb": 1.2
       },
       {
@@ -2598,7 +2622,7 @@
       {
         "type": "data_list",
         "subtype": null,
-        "total": 21
+        "total": 22
       },
       {
         "type": "data_list",
@@ -2938,7 +2962,7 @@
       {
         "type": "template",
         "subtype": null,
-        "total": 151
+        "total": 155
       },
       {
         "type": "template",

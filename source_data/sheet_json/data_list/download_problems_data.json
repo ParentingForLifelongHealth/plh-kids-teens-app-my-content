@@ -1,0 +1,47 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "download_problems_data",
+  "status": "released",
+  "rows": [
+    {
+      "id": "error",
+      "image": "images/icons/bug.svg",
+      "title::eng": "Oops",
+      "text::eng": "Something went wrong. Please check your connection and try again.",
+      "help_title::eng": "WHAT TO DO FIRST",
+      "help::eng": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "button_text::eng": "Try again",
+      "comment": "Download failed while online. Also the template's default."
+    },
+    {
+      "id": "cancelled",
+      "image": "images/icons/bug.svg",
+      "title::eng": "Oops",
+      "text::eng": "Something went wrong. Please check your connection and try again.",
+      "help_title::eng": "WHAT TO DO FIRST",
+      "help::eng": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "button_text::eng": "Try again",
+      "comment": "Only happens if something runs asset_pack: cancel_download"
+    },
+    {
+      "id": "waiting_for_connection",
+      "image": "images/icons/bug.svg",
+      "title::eng": "Oops",
+      "text::eng": "Something went wrong. Please check your connection and try again.",
+      "help_title::eng": "WHAT TO DO FIRST",
+      "help::eng": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "button_text::eng": "Try again",
+      "comment": "Offline. The download resumes by itself when the connection is back"
+    },
+    {
+      "id": "insufficient_storage",
+      "image": "images/icons/bug.svg",
+      "title::eng": "Your phone is full",
+      "text::eng": "Your phone has no space left to load your plan.\n\nLet's make some room together.",
+      "help_title::eng": "WHAT TO DO FIRST",
+      "help::eng": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below",
+      "button_text::eng": "Try again",
+      "comment": "Native only (needs open-app-builder PR #3681). Retry re-runs the space check"
+    }
+  ]
+}

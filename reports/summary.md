@@ -9,17 +9,17 @@
 | animated_slides | 1 |
 | apple_sign_in_button | 2 |
 | audio | 3 |
-| button | 116 |
+| button | 119 |
 | combo_box | 25 |
-| data_items | 183 |
+| data_items | 184 |
 | debug_toggle | 1 |
 | display_grid | 4 |
-| display_group | 116 |
+| display_group | 126 |
 | drawer | 1 |
 | google_sign_in_button | 2 |
-| image | 26 |
+| image | 29 |
 | items | 16 |
-| lottie_animation | 5 |
+| lottie_animation | 6 |
 | nested_properties | 251 |
 | number_selector | 1 |
 | plh_bottom_nav | 1 |
@@ -30,22 +30,22 @@
 | plh_lesson_cta | 2 |
 | plh_module_details_header | 1 |
 | plh_module_list_item | 2 |
-| plh_progress_bar | 4 |
+| plh_progress_bar | 8 |
 | qr_code | 1 |
 | radio_button_grid | 9 |
 | round_button | 17 |
 | select_text | 1 |
 | set_field | 4 |
-| set_variable | 3106 |
-| simple_checkbox | 1 |
+| set_variable | 3125 |
+| simple_checkbox | 3 |
 | task_card | 4 |
 | task_progress_bar | 4 |
-| template | 909 |
-| text | 291 |
+| template | 914 |
+| text | 302 |
 | text_area | 3 |
 | text_box | 24 |
 | text_bubble | 13 |
-| title | 66 |
+| title | 68 |
 | toggle_bar | 5 |
 | update_action_list | 1 |
 | video | 3 |
@@ -59,13 +59,13 @@
 | --- | --- |
 | add_data | 4 |
 | app_update | 1 |
-| asset_pack | 4 |
+| asset_pack | 6 |
 | auth | 3 |
-| emit: completed | 635 |
+| emit: completed | 639 |
 | emit: force_reload | 3 |
 | emit: force_reprocess | 17 |
 | emit: force_restart | 3 |
-| emit: server_sync | 6 |
+| emit: server_sync | 8 |
 | emit: set_language | 2 |
 | emit: uncompleted | 638 |
 | feedback | 13 |
@@ -79,13 +79,28 @@
 | reset_data | 3 |
 | save_to_device | 1 |
 | set_data | 94 |
-| set_field | 125 |
+| set_field | 131 |
 | set_item | 30 |
-| set_local | 125 |
+| set_local | 135 |
 | share | 3 |
 | task | 2 |
 | toast | 9 |
 | user | 3 |
+</details>
+
+<details open>
+<summary><h2>Estimated App Size on Device</h2></summary>
+
+Estimated space the app takes up on an Android or iOS device.
+
+| item | download | on_device |
+| --- | --- | --- |
+| App code (estimate) | - | 16.2 MB |
+| App content (sheets and translations) | - | 8.2 MB |
+| Bundled assets | - | 93.5 MB |
+| Total | - | 117.9 MB |
+
+App code is a fixed estimate and excludes native Android and iOS code.
 </details>
 
 <details open>
@@ -343,7 +358,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | images/homescreen/relation.svg | 37.3 | 15 |
 | images/homescreen/safety.svg | 116 | 1 |
 | images/homescreen/structure.svg | 46.9 | 15 |
-| images/icons/bug.svg | 1.2 | 2 |
+| images/icons/bug.svg | 1.2 | 7 |
 | images/icons/celebration.svg | 70.4 | 1 |
 | images/icons/chatbubble-ellipses-outline.svg | 0.8 | 1 |
 | images/icons/diamond-outline.svg | 0.6 | 2 |
@@ -591,7 +606,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 
 | type | subtype | total |
 | --- | --- | --- |
-| data_list |  | 21 |
+| data_list |  | 22 |
 | data_list | activities | 2 |
 | data_list | app_config_language_list | 1 |
 | data_list | campaign_rows | 1 |
@@ -659,7 +674,7 @@ Assets that are used within sheets and also can be found in the synced asset dat
 | global |  | 11 |
 | global | legal_terms | 1 |
 | global | onboarding | 10 |
-| template |  | 151 |
+| template |  | 155 |
 | template | generated | 694 |
 | template | legal_terms | 4 |
 </details>
