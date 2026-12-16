@@ -1,0 +1,164 @@
+{
+  "flow_type": "data_list",
+  "flow_name": "download_problems_data",
+  "status": "released",
+  "rows": [
+    {
+      "id": "error",
+      "image": "images/icons/bug.svg",
+      "title": "Oops",
+      "_translations": {
+        "title": {
+          "my_ms": true
+        },
+        "text": {
+          "my_ms": true
+        },
+        "help_title": {},
+        "help": {},
+        "button_text": {
+          "my_ms": true
+        }
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Oops"
+        },
+        "text": {
+          "eng": "Something went wrong. Please check your connection and try again."
+        },
+        "help_title": {
+          "eng": "WHAT TO DO FIRST"
+        },
+        "help": {
+          "eng": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below"
+        },
+        "button_text": {
+          "eng": "Try again"
+        }
+      },
+      "text": "Something went wrong. Please check your connection and try again.",
+      "help_title": "WHAT TO DO FIRST",
+      "help": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "button_text": "Try again"
+    },
+    {
+      "id": "cancelled",
+      "image": "images/icons/bug.svg",
+      "title": "Oops",
+      "_translations": {
+        "title": {
+          "my_ms": true
+        },
+        "text": {
+          "my_ms": true
+        },
+        "help_title": {},
+        "help": {},
+        "button_text": {
+          "my_ms": true
+        }
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Oops"
+        },
+        "text": {
+          "eng": "Something went wrong. Please check your connection and try again."
+        },
+        "help_title": {
+          "eng": "WHAT TO DO FIRST"
+        },
+        "help": {
+          "eng": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below"
+        },
+        "button_text": {
+          "eng": "Try again"
+        }
+      },
+      "text": "Something went wrong. Please check your connection and try again.",
+      "help_title": "WHAT TO DO FIRST",
+      "help": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "button_text": "Try again"
+    },
+    {
+      "id": "waiting_for_connection",
+      "image": "images/icons/bug.svg",
+      "title": "Oops",
+      "_translations": {
+        "title": {
+          "my_ms": true
+        },
+        "text": {
+          "my_ms": true
+        },
+        "help_title": {},
+        "help": {},
+        "button_text": {
+          "my_ms": true
+        }
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Oops"
+        },
+        "text": {
+          "eng": "Something went wrong. Please check your connection and try again."
+        },
+        "help_title": {
+          "eng": "WHAT TO DO FIRST"
+        },
+        "help": {
+          "eng": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below"
+        },
+        "button_text": {
+          "eng": "Try again"
+        }
+      },
+      "text": "Something went wrong. Please check your connection and try again.",
+      "help_title": "WHAT TO DO FIRST",
+      "help": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+      "button_text": "Try again"
+    },
+    {
+      "id": "insufficient_storage",
+      "image": "images/icons/bug.svg",
+      "title": "Your phone is full",
+      "_translations": {
+        "title": {},
+        "text": {},
+        "help_title": {},
+        "help": {},
+        "button_text": {
+          "my_ms": true
+        }
+      },
+      "_translatedFields": {
+        "title": {
+          "eng": "Your phone is full"
+        },
+        "text": {
+          "eng": "Your phone has no space left to load your plan.\n\nLet's make some room together."
+        },
+        "help_title": {
+          "eng": "WHAT TO DO FIRST"
+        },
+        "help": {
+          "eng": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below"
+        },
+        "button_text": {
+          "eng": "Try again"
+        }
+      },
+      "text": "Your phone has no space left to load your plan.\n\nLet's make some room together.",
+      "help_title": "WHAT TO DO FIRST",
+      "help": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below",
+      "button_text": "Try again"
+    }
+  ],
+  "_source": {
+    "name": "library PLH onboarding",
+    "path": "PLH onboarding.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1LUIu_aqkzYjyUq0ecQEmWJa62CEvQ4E2L4Fkz_94ydw"
+  }
+}
