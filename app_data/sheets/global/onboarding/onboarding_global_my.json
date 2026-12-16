@@ -78,7 +78,10 @@
     {
       "type": "declare_global_constant",
       "name": "legal_last_updated",
-      "value": 46371
+      "value": "15 December 2026",
+      "_translations": {
+        "value": {}
+      }
     }
   ],
   "_source": {
