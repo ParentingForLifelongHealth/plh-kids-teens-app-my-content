@@ -19,7 +19,7 @@
 | google_sign_in_button | 2 |
 | image | 29 |
 | items | 16 |
-| lottie_animation | 6 |
+| lottie_animation | 7 |
 | nested_properties | 251 |
 | number_selector | 1 |
 | plh_bottom_nav | 1 |
