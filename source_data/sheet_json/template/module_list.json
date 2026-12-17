@@ -173,11 +173,13 @@
     },
     {
       "type": "title",
-      "value": "@global.complete_course_title"
+      "value": "@global.complete_course_title",
+      "condition": "!!@global.complete_course_title"
     },
     {
       "type": "text",
-      "value": "@global.complete_course_text"
+      "value": "@global.complete_course_text",
+      "condition": "!!@global.complete_course_text"
     },
     {
       "type": "end_display_group"

@@ -1219,6 +1219,7 @@
           "_translations": {
             "value": {}
           },
+          "condition": "!!@global.complete_course_title",
           "name": "title_1",
           "_nested_name": "completed_title.title_1",
           "_dynamicFields": {
@@ -1229,11 +1230,22 @@
                 "type": "global",
                 "fieldName": "complete_course_title"
               }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@global.complete_course_title",
+                "matchedExpression": "!@global.complete_course_title",
+                "type": "global",
+                "fieldName": "complete_course_title"
+              }
             ]
           },
           "_dynamicDependencies": {
             "@global.complete_course_title": [
               "value"
+            ],
+            "!@global.complete_course_title": [
+              "condition"
             ]
           }
         },
@@ -1243,6 +1255,7 @@
           "_translations": {
             "value": {}
           },
+          "condition": "!!@global.complete_course_text",
           "name": "text_2",
           "_nested_name": "completed_title.text_2",
           "_dynamicFields": {
@@ -1253,11 +1266,22 @@
                 "type": "global",
                 "fieldName": "complete_course_text"
               }
+            ],
+            "condition": [
+              {
+                "fullExpression": "!!@global.complete_course_text",
+                "matchedExpression": "!@global.complete_course_text",
+                "type": "global",
+                "fieldName": "complete_course_text"
+              }
             ]
           },
           "_dynamicDependencies": {
             "@global.complete_course_text": [
               "value"
+            ],
+            "!@global.complete_course_text": [
+              "condition"
             ]
           }
         }
