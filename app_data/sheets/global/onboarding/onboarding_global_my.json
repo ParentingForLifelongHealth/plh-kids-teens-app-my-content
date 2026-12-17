@@ -69,6 +69,19 @@
         "value": {}
       },
       "exclude_from_translation": true
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_version",
+      "value": 20261215
+    },
+    {
+      "type": "declare_global_constant",
+      "name": "legal_last_updated",
+      "value": "15 December 2026",
+      "_translations": {
+        "value": {}
+      }
     }
   ],
   "_source": {

@@ -18,13 +18,15 @@
       "type": "declare_global_constant",
       "name": "deployment_terms_field",
       "value": "terms_v20241205_accepted",
-      "exclude_from_translation": true
+      "exclude_from_translation": true,
+      "comment": "Deprecated. Only used by accept_terms (old consent flow, still launched in plh_kids_kw and plh_kids_tz). Apps on PLH onboarding use legal_version in onboarding_global instead."
     },
     {
       "type": "declare_global_constant",
       "name": "deployment_terms_text",
       "value": "5 December 2024",
-      "exclude_from_translation": true
+      "exclude_from_translation": true,
+      "comment": "Deprecated. Only used by accept_terms (old consent flow, still launched in plh_kids_kw and plh_kids_tz). Apps on PLH onboarding use legal_version in onboarding_global instead."
     }
   ]
 }
