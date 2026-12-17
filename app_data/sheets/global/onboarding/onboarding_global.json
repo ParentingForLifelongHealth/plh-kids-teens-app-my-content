@@ -549,7 +549,9 @@
       "name": "legal_last_updated_text",
       "value": "Last updated: @global.legal_last_updated",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     }
   ],

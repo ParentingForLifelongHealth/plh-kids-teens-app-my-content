@@ -38,9 +38,7 @@
       "name": "deployment_terms_text",
       "value": "5 December 2024",
       "_translations": {
-        "value": {
-          "my_ms": true
-        }
+        "value": {}
       },
       "exclude_from_translation": true
     }
