@@ -55,7 +55,7 @@ config.remote_functions = {
 // Hacky fix to point extended deployment to translations within its own repo
 config.translations.translated_strings_path = "./app_data/translations_source/translated_strings";
 
-config.web.favicon_asset = "images/logos/favicon.png";
+config.web.favicon_asset = "images/logos/favicon.svg";
 
 config.api.db_name = "plh_kids_teens_my";
 config.app_data.output_path = "./app_data";
