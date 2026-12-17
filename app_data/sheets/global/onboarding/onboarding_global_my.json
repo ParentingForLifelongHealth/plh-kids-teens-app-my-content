@@ -80,7 +80,9 @@
       "name": "legal_last_updated",
       "value": "15 December 2026",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     }
   ],

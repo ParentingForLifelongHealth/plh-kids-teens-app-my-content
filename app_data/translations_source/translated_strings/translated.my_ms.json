@@ -1,11 +1,5 @@
 [
   {
-    "SourceText": "Privacy Policy",
-    "text": "Dasar Privasi",
-    "type": "data_list",
-    "note": ""
-  },
-  {
     "SourceText": "Your data is important to us. This privacy policy sets out our policies for the collection, use, and disclosure of personal data in the use of @global.app_name_full.\n\nPlease read this privacy policy carefully. By downloading or using the app, you confirm that you have been informed about the collection and use of personal data in relation to this policy. Where our processing activities require explicit consent, we will ask you directly if you would like to share your data. We will not use or share your personal data with anyone except as described in this privacy policy.\n\nThe terms used in this privacy policy have the same meanings as in our terms and conditions, unless otherwise defined in this privacy policy.",
     "text": "Data anda penting bagi kami. Dasar privasi ini menetapkan dasar kami untuk pengumpulan, penggunaan dan pendedahan data peribadi dalam penggunaan @global.app_name_full.\n\nSila baca dasar privasi ini dengan teliti. Dengan memuat turun atau menggunakan apl, anda mengesahkan untuk dimaklumkan mengenai pengumpulan dan penggunaan data peribadi berhubung dengan dasar ini. Kami tidak akan menggunakan atau berkongsi data peribadi anda dengan sesiapa kecuali seperti yang diterangkan dalam dasar privasi ini.\n\nTerma yang digunakan dalam dasar privasi ini mempunyai maksud yang sama seperti dalam terma dan syarat kami, melainkan ditakrifkan sebaliknya dalam dasar privasi ini.",
     "type": "data_list",
@@ -126,7 +120,7 @@
     "note": ""
   },
   {
-    "SourceText": "Cookies are small files that store data, often used to save user-specific information. They allow websites and apps to retrieve this stored information, enabling a more personalised and efficient user experience.\n\nWe use a number of third party services (see Information Sharing and Third Party Service Providers and Websites above) to support the functioning of the app. We use third party cookies through Firebase and GlitchTip and first party cookies through Matomo. In short, first-party cookies are from @global.app_name_full, and third-party cookies come from other places as described.\n\nFor further information on the handling of cookies see below:\n- [GlitchTip](https://glitchtip.com/legal/privacy)\n- [Firebase](https://firebase.google.com/support/privacy)\n- [Matomo](https://matomo.org/blog/2020/02/web-analytics-cookies-gdpr/)\n\nWe use cookies for the following purposes: \nFunctionality (so-called “technical cookies”). This type of cookies cannot be disabled since allow the functionality of the app; \nAnalysis (so-called “statistical cookies”) . This type of cookies allow the analysis of your choices and behaviour for statistical purposes. The data are aggregated and anonymised. \n\nYou have the option to adjust your browser settings to decline all or specific browser cookies or to notify you when sites initiate or access cookies. For android devices this should be done on the google chrome app. Remember, disabling cookies can affect the functionality of websites or web apps, as they may rely on these cookies for essential features.",
+    "SourceText": "Cookies are small files that store data, often used to save user-specific information. They allow websites and apps to retrieve this stored information, enabling a more personalised and efficient user experience.\n\nWe use a number of third party services (see Information Sharing and Third Party Service Providers and Websites above) to support the functioning of the app. We use third party cookies through Firebase and GlitchTip and first party cookies through Matomo. In short, first-party cookies are from @global.app_name_full, and third-party cookies come from other places as described.\n\nFor further information on the handling of cookies see below:\n- [GlitchTip](https://glitchtip.com/legal/privacy)\n- [Firebase](https://firebase.google.com/support/privacy)\n- [Matomo](https://matomo.org/blog/2020/02/web-analytics-cookies-gdpr/)\n\nWe use cookies for the following purposes: \nFunctionality (so-called “technical cookies”). This type of cookies cannot be disabled since allow the functionality of the app; \nAnalysis (so-called “statistical cookies”). This type of cookies allow the analysis of your choices and behaviour for statistical purposes. The data are aggregated and anonymised. \n\nYou have the option to adjust your browser settings to decline all or specific browser cookies or to notify you when sites initiate or access cookies. For android devices this should be done on the google chrome app. Remember, disabling cookies can affect the functionality of websites or web apps, as they may rely on these cookies for essential features.",
     "text": "Kuki ialah fail kecil yang menyimpan data, yang sering digunakan untuk menyimpan maklumat khusus pengguna. Ia membolehkan laman web dan apl mendapatkan semula maklumat yang disimpan ini, membolehkan pengalaman pengguna yang lebih diperibadikan dan cekap.\n\nKami menggunakan beberapa perkhidmatan pihak ketiga (lihat bahagian berkaitan di bawah) untuk menyokong fungsi aplikasi. Kami menggunakan kuki pihak ketiga melalui Firebase dan GlitchTip dan kuki pihak pertama melalui Matomo. Secara ringkasnya, kuki pihak pertama adalah daripada @global.app_name_full, dan kuki pihak ketiga datang dari tempat lain seperti yang diterangkan.\n\nUntuk maklumat lanjut tentang pengendalian kuki, sila lihat di bawah:\n- [GlitchTip](https://glitchtip.com/legal/privacy)\n- [Firebase](https://firebase.google.com/support/privacy)\n- [Matomo](https://matomo.org/blog/2020/02/web-analytics-cookies-gdpr/)\n\nKami menggunakan kuki untuk tujuan berikut:\nFungsi (yang dipanggil \"kuki teknikal\"). Kuki jenis ini tidak boleh dimatikan kerana ia membenarkan apl berfungsi;\nAnalisis (yang dipanggil \"kuki statistik\"). Kuki jenis ini membenarkan analisis pilihan dan tingkah laku anda untuk tujuan statistik. Data dikumpul adalah secara agregat dan dirahsiakan.\n\nAnda mempunyai pilihan untuk melaraskan tetapan pelayar anda bagi menolak semua atau kuki pelayar tertentu atau untuk memaklumkan anda apabila tapak memulakan atau mengakses kuki. Untuk peranti Android, ini perlu dilakukan pada aplikasi Google Chrome. Ingat, melumpuhkan kuki boleh menjejaskan fungsi laman web atau aplikasi web, kerana ia mungkin bergantung pada kuki ini untuk ciri penting.",
     "type": "data_list",
     "note": "The string @global.app_name_full, should not be translated."
@@ -488,6 +482,24 @@
   {
     "SourceText": "Other location",
     "text": "Lokasi lain",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Oops",
+    "text": "Oops",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Something went wrong. Please check your connection and try again.",
+    "text": "Terdapat masalah teknikal. Sila semak sambungan internet anda dan cuba semula.",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Try again",
+    "text": "Cuba sekali lagi",
     "type": "data_list",
     "note": ""
   },
@@ -10116,12 +10128,6 @@
     "note": ""
   },
   {
-    "SourceText": "5 December 2024",
-    "text": "5 Disember 2024",
-    "type": "global",
-    "note": ""
-  },
-  {
     "SourceText": "Tap and choose",
     "text": "Klik dan pilih",
     "type": "global",
@@ -11028,12 +11034,6 @@
     "note": ""
   },
   {
-    "SourceText": "Continue",
-    "text": "Teruskan",
-    "type": "global",
-    "note": ""
-  },
-  {
     "SourceText": "You’re all set!",
     "text": "Anda sudah sedia!",
     "type": "global",
@@ -11042,6 +11042,12 @@
   {
     "SourceText": "Your profile is complete, and you’re ready to begin!",
     "text": "Profil anda sudah siap, anda sedia untuk bermula!",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "Continue",
+    "text": "Teruskan",
     "type": "global",
     "note": ""
   },
@@ -11062,6 +11068,12 @@
     "text": "Cuba sekali lagi",
     "type": "global",
     "note": ""
+  },
+  {
+    "SourceText": "Last updated: @global.legal_last_updated",
+    "text": "Kemas kini terakhir: @global.legal_last_updated",
+    "type": "global",
+    "note": "The string @global.legal_last_updated should not be translated."
   },
   {
     "SourceText": "**Almost done!**\n\nThe last questions help us set up the App for you.",
@@ -11170,6 +11182,12 @@
     "text": "**Helo! Saya @fields.facilitator_name. Terima kasih kerana berada di sini.**\n\nSaya akan menemani anda belajar melalui @global.app_name. Sebentar lagi, saya akan tanya beberapa soalan supaya pembelajaran anda dapat disesuaikan mengikut keperluan anda!",
     "type": "global",
     "note": "The following strings should not be translated:\n@fields.facilitator_name.\n@global.app_name!"
+  },
+  {
+    "SourceText": "15 December 2026",
+    "text": "15 Disember 2026",
+    "type": "global",
+    "note": ""
   },
   {
     "SourceText": "Welcome to @global.app_name! We’re so happy you’re here! Let’s find the right guide to support you in your parenting journey.",
