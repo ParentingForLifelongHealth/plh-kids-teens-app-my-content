@@ -350,7 +350,9 @@
       "name": "onboarding_error_troubleshoot_title",
       "value": "WHAT TO DO FIRST",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -358,7 +360,9 @@
       "name": "onboarding_error_troubleshoot",
       "value": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -415,7 +419,9 @@
       "name": "onboarding_no_connection_troubleshoot_title",
       "value": "WHAT TO DO FIRST",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -423,7 +429,9 @@
       "name": "onboarding_no_connection_troubleshoot",
       "value": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -440,7 +448,9 @@
       "name": "onboarding_no_space_title",
       "value": "Your phone is full",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -448,7 +458,9 @@
       "name": "onboarding_no_space_text",
       "value": "Your phone has no space left to load your plan.\n\nLet's make some room together.",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -466,7 +478,9 @@
       "name": "onboarding_no_space_troubleshoot_title",
       "value": "WHAT TO DO FIRST",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -474,7 +488,9 @@
       "name": "onboarding_no_space_troubleshoot",
       "value": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -492,7 +508,9 @@
       "name": "onboarding_data_consent_intro_text",
       "value": "Making the app work for you",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -500,7 +518,9 @@
       "name": "onboarding_data_consent_impact_text",
       "value": "I agree that Parenting for Lifelong Health can use what I choose to share about my wellbeing, my child’s health and development, and any difficult or unsafe experiences my child has had, to see if the programme helps families.",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -508,7 +528,9 @@
       "name": "onboarding_data_consent_personalisation_text",
       "value": "I agree that Parenting for Lifelong Health can use my details (like my name, location and family information) to personalise the app. I need this to use the app.",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -516,7 +538,9 @@
       "name": "onboarding_data_consent_required_text",
       "value": "Please tick the second box to continue.",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -529,7 +553,9 @@
       "name": "legal_update_title",
       "value": "We have updated our @global.privacy_policy",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {
@@ -537,7 +563,9 @@
       "name": "legal_update_text",
       "value": "The policy now explains what we receive when you sign in, who can see it, how long we keep it and how to delete your account.\n\n**What you should know:**\n- Signing in is optional. You can choose \"Continue without an account\".\n- If you sign in, we receive your name, your email address (or Apple's private relay address), your profile picture if you have one, and a unique account ID.\n- We use this only to save your progress and show your name and picture in the app. We do not sell it or use it for advertising.",
       "_translations": {
-        "value": {}
+        "value": {
+          "my_ms": true
+        }
       }
     },
     {

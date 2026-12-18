@@ -384,6 +384,30 @@
     "note": ""
   },
   {
+    "SourceText": "Getting everything ready for you",
+    "text": "Semuanya sedang disiapkan untuk anda",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Looking at what your child needs",
+    "text": "Kami sedang fahami apa yang anak anda perlukan",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Getting ideas from experts",
+    "text": "Kami sedang dapatkan idea daripada pakar",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Making this just for your family",
+    "text": "Sedang disediakan khas untuk keluarga anda",
+    "type": "data_list",
+    "note": ""
+  },
+  {
     "SourceText": "Johor",
     "text": "Johor",
     "type": "data_list",
@@ -494,6 +518,36 @@
   {
     "SourceText": "Something went wrong. Please check your connection and try again.",
     "text": "Terdapat masalah teknikal. Sila semak sambungan internet anda dan cuba semula.",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+    "text": "📱 Buka Tetapan\n\n📶 Hidupkan Wi-Fi atau Data Internet Mudah Alih\n\n↩️ Kembali ke sini dan klik butang di bawah",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Your phone is full",
+    "text": "Ruang storan telefon anda sudah penuh",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "Your phone has no space left to load your plan.\n\nLet's make some room together.",
+    "text": "Ruang storan telefon anda tidak mencukupi untuk memuatkan pelan anda.\n\nJom kita kosongkan sedikit ruang sama-sama.",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "WHAT TO DO FIRST",
+    "text": "LANGKAH PERTAMA ANDA",
+    "type": "data_list",
+    "note": ""
+  },
+  {
+    "SourceText": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below",
+    "text": "🗑️ Padam beberapa gambar atau video\n\n↩️ Kembali ke sini dan klik butang di bawah",
     "type": "data_list",
     "note": ""
   },
@@ -11064,8 +11118,68 @@
     "note": ""
   },
   {
+    "SourceText": "📱 Open Settings\n\n📶 Turn on Wi-Fi or Mobile Data\n\n↩️ Come back here and tap the button below",
+    "text": "📱 Buka Tetapan\n\n📶 Hidupkan Wi-Fi atau Data Mudah Alih\n\n↩️ Kembali ke sini dan klik butang di bawah",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "Your phone is full",
+    "text": "Ruang storan telefon anda sudah penuh",
+    "type": "global",
+    "note": ""
+  },
+  {
     "SourceText": "Try again",
     "text": "Cuba sekali lagi",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "WHAT TO DO FIRST",
+    "text": "LANGKAH PERTAMA ANDA",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "🗑️ Delete some photos or videos\n\n↩️ Come back here and tap the button below",
+    "text": "🗑️ Padam beberapa gambar atau video\n\n↩️ Kembali ke sini dan klik butang di bawah",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "Making the app work for you",
+    "text": "Aplikasi sedang disesuaikan khusus untuk anda",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "I agree that Parenting for Lifelong Health can use what I choose to share about my wellbeing, my child’s health and development, and any difficult or unsafe experiences my child has had, to see if the programme helps families.",
+    "text": "Saya setuju Parenting for Lifelong Health boleh menggunakan maklumat yang saya pilih untuk kongsi tentang kesejahteraan saya, kesihatan dan perkembangan anak saya, serta apa-apa pengalaman sukar atau tidak selamat yang pernah dialami anak saya, untuk melihat sama ada program ini membantu keluarga.",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "I agree that Parenting for Lifelong Health can use my details (like my name, location and family information) to personalise the app. I need this to use the app.",
+    "text": "Saya bersetuju bahawa Parenting for Lifelong Health boleh menggunakan maklumat saya (seperti nama, lokasi dan maklumat keluarga saya) untuk menyesuaikan aplikasi ini. Saya perlu bersetuju dengan perkara ini untuk menggunakan aplikasi ini.",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "Please tick the second box to continue.",
+    "text": "Sila tandakan kotak kedua untuk teruskan.",
+    "type": "global",
+    "note": ""
+  },
+  {
+    "SourceText": "We have updated our @global.privacy_policy",
+    "text": "Kami telah mengemas kini @global.privacy_policy kami",
+    "type": "global",
+    "note": "The string @global.privacy_policy should not be translated."
+  },
+  {
+    "SourceText": "The policy now explains what we receive when you sign in, who can see it, how long we keep it and how to delete your account.\n\n**What you should know:**\n- Signing in is optional. You can choose \"Continue without an account\".\n- If you sign in, we receive your name, your email address (or Apple's private relay address), your profile picture if you have one, and a unique account ID.\n- We use this only to save your progress and show your name and picture in the app. We do not sell it or use it for advertising.",
+    "text": "Kini, dasar ini menerangkan maklumat yang kami terima apabila anda log masuk, siapa yang boleh melihatnya, berapa lama kami menyimpannya dan cara untuk memadam akaun anda.\n\n**Perkara yang perlu anda tahu:**\n- Log masuk tidak wajib. Anda boleh pilih \"Teruskan tanpa akaun\".\n- Jika anda log masuk, kami akan menerima nama anda, alamat e-mel anda (atau alamat e-mel \"private relay\" daripada Apple), gambar profil anda jika ada, dan ID akaun yang unik.\n- Kami hanya menggunakan maklumat ini untuk menyimpan kemajuan anda dan memaparkan nama serta gambar anda dalam aplikasi. Kami tidak menjualnya atau menggunakannya untuk tujuan pengiklanan.",
     "type": "global",
     "note": ""
   },
