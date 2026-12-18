@@ -14,8 +14,12 @@
         "text": {
           "my_ms": true
         },
-        "help_title": {},
-        "help": {},
+        "help_title": {
+          "my_ms": true
+        },
+        "help": {
+          "my_ms": true
+        },
         "button_text": {
           "my_ms": true
         }
@@ -53,8 +57,12 @@
         "text": {
           "my_ms": true
         },
-        "help_title": {},
-        "help": {},
+        "help_title": {
+          "my_ms": true
+        },
+        "help": {
+          "my_ms": true
+        },
         "button_text": {
           "my_ms": true
         }
@@ -92,8 +100,12 @@
         "text": {
           "my_ms": true
         },
-        "help_title": {},
-        "help": {},
+        "help_title": {
+          "my_ms": true
+        },
+        "help": {
+          "my_ms": true
+        },
         "button_text": {
           "my_ms": true
         }
@@ -125,10 +137,18 @@
       "image": "images/icons/bug.svg",
       "title": "Your phone is full",
       "_translations": {
-        "title": {},
-        "text": {},
-        "help_title": {},
-        "help": {},
+        "title": {
+          "my_ms": true
+        },
+        "text": {
+          "my_ms": true
+        },
+        "help_title": {
+          "my_ms": true
+        },
+        "help": {
+          "my_ms": true
+        },
         "button_text": {
           "my_ms": true
         }
